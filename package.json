@@ -19,20 +19,20 @@
     "@tanstack/react-start": "^1.170.1",
     "@vitejs/plugin-react": "^6.3.1",
     "clsx": "^2.1.1",
-    "lucide-react": "^1.91.0",
+    "lucide-react": "^1.94.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "tailwind-merge": "^3.7.3",
     "tailwindcss": "^4.3.5",
-    "vite": "^8.4.2"
+    "vite": "^8.4.4"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
-    "@types/react": "^19.3.3",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "oxfmt": "^0.82.0",
-    "oxlint": "^1.97.0",
-    "typescript": "^7.0.2"
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
+    "typescript": "^7.1.2"
   },
-  "packageManager": "pnpm@12.29.0"
+  "packageManager": "pnpm@12.30.1"
 }
